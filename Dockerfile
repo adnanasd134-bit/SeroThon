@@ -12,6 +12,6 @@ COPY . .
 
 RUN pip install --no-cache-dir -U pip
 RUN pip install --no-cache-dir -r requirements.txt
-RUN pip install --no-cache-dir heroku3
+RUN pip install --no-cache-dir heroku3 six requests urllib3 python-dotenv
 
 CMD ["python3", "-m", "zira"]
