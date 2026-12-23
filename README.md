@@ -1,5 +1,6 @@
 
-<a href="https://ibb.co/sv7XrcH"><img src="https://i.ibb.co/sv7XrcH/SERO.jpg" alt="SERO" border="0"></a>
+![SERO](https://i.ibb.co/M55fVkCp/image.jpg)
+
 
 **〔 سـورس شيرو - SERO 〕**
 
