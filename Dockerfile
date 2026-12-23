@@ -1,14 +1,18 @@
-FROM zilzalll/zthon:slim-buster
+FROM python:3.10-slim-bullseye
 
-RUN git clone https://github.com/Zilzalll/ZThon.git /root/zira
+RUN apt-get update && apt-get install -y \
+    git \
+    ffmpeg \
+    libwebp-dev \
+    libjpeg-dev \
+    zlib1g-dev \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
 
-WORKDIR /root/zira
+WORKDIR /app
+COPY . .
 
-RUN curl -sL https://deb.nodesource.com/setup_16.x | bash -
-RUN apt-get install -y nodejs
-RUN npm i -g npm
-RUN pip3 install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -U pip
+RUN pip install --no-cache-dir -r requirements.txt
 
-ENV PATH="/home/zira/bin:$PATH"
-
-CMD ["python3","-m","zira"]
+CMD ["python3", "-m", "zira"]
