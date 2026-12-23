@@ -7,7 +7,7 @@
 # الملــف محمــي بحقــوق النشـــر والملـكيـه
 # تخمــط بــدون ذكــر المصــدر ابلــع حســابـك بانـــد
 """ 
-CC Checker & Generator for ZThon™ t.me/ZThon
+CC Checker & Generator for SERO™ t.me/SERO
 Write file by Zelzal t.me/zzzzl1l
 hhh o ya beby
 

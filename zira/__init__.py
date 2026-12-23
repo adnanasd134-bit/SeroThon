@@ -14,8 +14,8 @@ from .sql_helper.globals import addgvar, delgvar, gvarstatus
 
 __version__ = "3.3.2"
 __license__ = "حقـوق سـورس زدثــون"
-__author__ = "زدثــون <https://T.me/ZThon>"
-__copyright__ = "ZThon Source (C) 2020 - 2024  " + __author__
+__author__ = "زدثــون <https://T.me/SERO>"
+__copyright__ = "SERO Source (C) 2020 - 2024  " + __author__
 
 zedub.version = __version__
 LOGS = logging.getLogger("زدثــون")
@@ -25,7 +25,7 @@ StartTime = time.time()
 zedversion = "3.3.2"
 
 if Config.UPSTREAM_REPO == "zel":
-    UPSTREAM_REPO_URL = "https://github.com/Zilzalll/ZThon"
+    UPSTREAM_REPO_URL = "https://github.com/Zilzalll/SERO"
 else:
     UPSTREAM_REPO_URL = Config.UPSTREAM_REPO
 

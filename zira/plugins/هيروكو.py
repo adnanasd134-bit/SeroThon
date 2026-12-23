@@ -1,4 +1,4 @@
-# Heroku manager for your ZThon
+# Heroku manager for your SERO
 
 # CC- @refundisillegal\nSyntax:-\n.get var NAME\n.del var NAME\n.set var NAME
 

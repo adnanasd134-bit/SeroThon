@@ -1,6 +1,6 @@
 #𝙕𝙏𝙝𝙤𝙣 ®
-# Port to ZThon
-# modified by @ZThon
+# Port to SERO
+# modified by @SERO
 # Copyright (C) 2022.
 
 import asyncio

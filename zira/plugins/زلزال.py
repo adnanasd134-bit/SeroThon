@@ -121,7 +121,7 @@ async def _(event):
                 await borg.send_file(
                     event.chat_id,
                     zelzal,
-                    caption=f"**{zelzal.text}\nBy: @ZThon**",
+                    caption=f"**{zelzal.text}\nBy: @SERO**",
                 )
 
             else:
@@ -146,7 +146,7 @@ async def _(event):
                 await borg.send_file(
                     event.chat_id,
                     zelzal,
-                    caption=f"**{zelzal.text}\nBy: @ZThon**",
+                    caption=f"**{zelzal.text}\nBy: @SERO**",
                 )
 
             else:

@@ -1,5 +1,5 @@
 # تحديث واضافات زدثــون
-# ZThon UsetBot T.me/ZedThon
+# SERO UsetBot T.me/ZedThon
 # Devolper ZelZal T.me/zzzzl1l
 import asyncio
 import contextlib
@@ -744,7 +744,7 @@ async def pussycat(args):
             "{tr}حزمة -e👌 <packname>",
         ],
         "مثــال": [
-            "{tr}حزمة -e👌 ZThon",
+            "{tr}حزمة -e👌 SERO",
         ],
     },
 )
@@ -776,7 +776,7 @@ async def pic2packcmd(event):
     except Exception:
         emoji = "▫️"
     chat = "@Stickers"
-    name = "ZThon_" + "".join(
+    name = "SERO_" + "".join(
         random.choice(list(string.ascii_lowercase + string.ascii_uppercase))
         for _ in range(16)
     )

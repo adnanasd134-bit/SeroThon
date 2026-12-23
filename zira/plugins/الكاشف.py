@@ -13,7 +13,7 @@ from ..core.managers import edit_delete, edit_or_reply
 from ..helpers.utils import reply_id
 
 ZelzalPH_cmd = (
-    "𓆩 [𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 📲 - كـاشـف الارقـام العربيــة](t.me/ZThon) 𓆪\n\n"
+    "𓆩 [𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 📲 - كـاشـف الارقـام العربيــة](t.me/SERO) 𓆪\n\n"
     "**⪼ الامــر ↵**\n\n"
     "⪼ `.اكشف` + الـرقـم مـع مفتـاح الـدولة\n\n"
     "**⪼ الوصـف :**\n"
@@ -40,18 +40,18 @@ async def _(event): #Code by T.me/zzzzl1l
             await conv.send_message("/start")
             await conv.get_response()
             await conv.send_message(number)
-            zthon = await conv.get_response()
-            malath = zthon.text
-            await borg.send_message(event.chat_id, zthon)
+            SERO = await conv.get_response()
+            malath = SERO.text
+            await borg.send_message(event.chat_id, SERO)
             await zed.delete()
         except YouBlockedUserError:
             await zedub(unblock("ZZIIIbot"))
             await conv.send_message("/start")
             await conv.get_response()
             await conv.send_message(number)
-            zthon = await conv.get_response()
-            malath = zthon.text
-            await borg.send_message(event.chat_id, zthon)
+            SERO = await conv.get_response()
+            malath = SERO.text
+            await borg.send_message(event.chat_id, SERO)
             await zed.delete()
 
 

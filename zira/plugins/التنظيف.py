@@ -1,4 +1,4 @@
-# ZThon module for purging unneeded messages(usually spam or ot).
+# SERO module for purging unneeded messages(usually spam or ot).
 import re
 import asyncio
 from asyncio import sleep

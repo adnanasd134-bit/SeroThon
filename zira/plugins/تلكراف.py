@@ -1,4 +1,4 @@
-# telegraph utils for ZThon
+# telegraph utils for SERO
 import os
 import random
 import string

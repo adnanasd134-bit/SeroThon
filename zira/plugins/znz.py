@@ -1,13 +1,13 @@
 # Zilzalll
 # Copyright (C) 2023 Zilzalll . All Rights Reserved
 #
-# This file is a part of < https://github.com/Zilzalll/ZThon/ >
+# This file is a part of < https://github.com/Zilzalll/SERO/ >
 # PLease read the GNU Affero General Public License in
-# <https://www.github.com/Zilzalll/ZThon/blob/main/LICENSE/>.
+# <https://www.github.com/Zilzalll/SERO/blob/main/LICENSE/>.
 """سـورس زدثــون ™
 So تخمـط الملـف اهينك واطشك للناس خماط واوثق عليك
 Copyright (C) 2023 Zilzalll . All Rights Reserved
-Credit: https://github.com/Zilzalll/ZThon
+Credit: https://github.com/Zilzalll/SERO
 Devloper: https://t.me/zzzzl1l - زلــزال الهيبــه"""
 """import json
 import math

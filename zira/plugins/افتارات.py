@@ -27,7 +27,7 @@ from . import reply_id
 async def _(event):
     zzevent = await edit_or_reply(event, "**╮•⎚ جـارِ تحميـل حـالات واتـس ...**")
     try:
-        ZTHONR = [
+        SEROR = [
             zlzzl
             async for zlzzl in event.client.iter_messages(
                 "@RSHDO5", filter=InputMessagesFilterVideo
@@ -36,7 +36,7 @@ async def _(event):
         aing = await event.client.get_me()
         await event.client.send_file(
             event.chat_id,
-            file=random.choice(ZTHONR),
+            file=random.choice(SEROR),
             caption=f"**🎆┊حـالات واتـس قصيـرة 🧸♥️**",
         )
         await zzevent.delete()
@@ -48,7 +48,7 @@ async def _(event):
 async def _(event):
     zzevent = await edit_or_reply(event, "**╮•⎚ جـارِ تحميـل الستـوري ...**")
     try:
-        ZTHONR = [
+        SEROR = [
             zlzzl
             async for zlzzl in event.client.iter_messages(
                 "@AA_Zll", filter=InputMessagesFilterVideo
@@ -57,7 +57,7 @@ async def _(event):
         aing = await event.client.get_me()
         await event.client.send_file(
             event.chat_id,
-            file=random.choice(ZTHONR),
+            file=random.choice(SEROR),
             caption=f"**🎆┊ستـوريات آنمـي قصيـرة 🖤🧧**",
         )
         await zzevent.delete()
@@ -174,7 +174,7 @@ async def _(event):
 async def _(event):
     zzevent = await edit_or_reply(event, "**╮•⎚ جـارِ تحميـل الرياكشـن ...**")
     try:
-        ZTHONR = [
+        SEROR = [
             zlzzl
             async for zlzzl in event.client.iter_messages(
                 "@reagshn", filter=InputMessagesFilterVideo
@@ -183,7 +183,7 @@ async def _(event):
         aing = await event.client.get_me()
         await event.client.send_file(
             event.chat_id,
-            file=random.choice(ZTHONR),
+            file=random.choice(SEROR),
             caption=f"** 🎬┊رياكشـن تحشيـش ➧🎃😹◟**",
         )
         await zzevent.delete()
@@ -195,7 +195,7 @@ async def _(event):
 async def _(event):
     zzevent = await edit_or_reply(event, "**╮•⎚ جـارِ تحميـل مقطـع ادت ...**")
     try:
-        ZTHONR = [
+        SEROR = [
             asupan
             async for asupan in event.client.iter_messages(
                 "@snje1", filter=InputMessagesFilterVideo
@@ -204,7 +204,7 @@ async def _(event):
         aing = await event.client.get_me()
         await event.client.send_file(
             event.chat_id,
-            file=random.choice(ZTHONR),
+            file=random.choice(SEROR),
             caption=f"**🎬┊مقاطـع ايـدت منوعـه ➧ 🖤🎭◟**",
         )
         await zzevent.delete()

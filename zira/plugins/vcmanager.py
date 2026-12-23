@@ -1,5 +1,5 @@
 # تعريب وتحديث فريق زدثــون
-# ZThon UsetBot T.me/ZedThon
+# SERO UsetBot T.me/ZedThon
 # Devolper ZelZal T.me/zzzzl1l
 from telethon import functions
 from telethon.errors import ChatAdminRequiredError, UserAlreadyInvitedError
@@ -160,7 +160,7 @@ async def info_vc(event):
     info={
         "header": "لـ تغييـر عنـوان المكالمـه",
         "الاستخـدام": "{tr}عنوان + نـص",
-        "مثــال :": "{tr}عنوان زدثون",
+        "مثــال :": "{tr}عنوان شيرو",
     },
 )
 async def title_vc(event):
