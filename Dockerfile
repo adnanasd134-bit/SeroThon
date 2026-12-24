@@ -14,5 +14,6 @@ COPY . .
 RUN pip install --no-cache-dir -U pip
 RUN pip install --no-cache-dir -r requirements.txt
 RUN pip install --no-cache-dir heroku3 six requests urllib3 python-dotenv validators gitpython pillow aiohttp beautifulsoup4 sqlalchemy psycopg2-binary pytz
+RUN touch cinemagoer.db
 
 CMD ["python3", "-m", "zira"]
