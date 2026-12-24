@@ -6,4 +6,6 @@ ipaddress
 lxml_html_clean
 cinemagoer
 psycopg[binary]
+sqlalchemy_json
+moviepy==1.0.3
 
