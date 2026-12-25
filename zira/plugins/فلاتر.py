@@ -8,7 +8,10 @@ import string
 from PIL import Image, ImageFilter
 from telethon.tl.functions.messages import ImportChatInviteRequest as Get
 
-from . import Convert, zedub
+from . import zedub
+from ..helpers import Convert
+
+
 
 from ..core.managers import edit_delete, edit_or_reply
 from ..helpers import asciiart, zed_meeme, zed_meme, media_type, meme_type
