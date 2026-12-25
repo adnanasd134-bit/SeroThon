@@ -1,5 +1,5 @@
 #𝙕𝙏𝙝𝙤𝙣 ®
-#الملـف حقـوق وكتابـة زلـزال الهيبـه ⤶ @zzzzl1l خاص بسـورس ⤶ 𝙕𝙏𝙝𝙤𝙣
+#الملـف حقـوق وكتابـة زلـزال الهيبـه ⤶ @SERO_0090 خاص بسـورس ⤶ 𝙕𝙏𝙝𝙤𝙣
 #الملف مرفـوع ع استضـافتـي مهمـا خمطت راح تطلـع حقـــوقــي بســورســـك
 #هههههههههههههههههه
 
@@ -12,7 +12,7 @@ from . import zedub
 from ..core.managers import edit_delete, edit_or_reply
 from ..helpers.utils import reply_id
 
-ZelzalPH_cmd = (
+SERO𓅛PH_cmd = (
     "𓆩 [𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 📲 - كـاشـف الارقـام العربيــة](t.me/SERO_0090) 𓆪\n\n"
     "**⪼ الامــر ↵**\n\n"
     "⪼ `.اكشف` + الـرقـم مـع مفتـاح الـدولة\n\n"
@@ -22,7 +22,7 @@ ZelzalPH_cmd = (
 
 
 @zedub.zed_cmd(pattern="اكشف(?: |$)([\s\S]*)")
-async def _(event): #Code by T.me/zzzzl1l
+async def _(event): #Code by T.me/SERO_0090
     number = event.pattern_match.group(1)
     reply = await event.get_reply_message()
     if not number and reply:
@@ -33,9 +33,9 @@ async def _(event): #Code by T.me/zzzzl1l
         return await edit_delete(
             event, "**- الرقم خطأ او لم تقم بادخال كود الدولة +**", 10
         )
-    zelzal = "@ZZIIIbot" #Code by T.me/zzzzl1l
+    zelzal = "@ZZIIIbot" #Code by T.me/SERO_0090
     zed = await edit_or_reply(event, "**⎉╎جـارِ الكشـف عن الرقـم 📲**\n**⎉╎انتظـر قليـلاً ... ▬▭**")
-    async with borg.conversation(zelzal) as conv: # code by t.me/zzzzl1l
+    async with borg.conversation(zelzal) as conv: # code by t.me/SERO_0090
         try:
             await conv.send_message("/start")
             await conv.get_response()
@@ -59,4 +59,4 @@ async def _(event): #Code by T.me/zzzzl1l
 # Copyright (C) 2022 Zed-Thon . All Rights Reserved
 @zedub.zed_cmd(pattern="الكاشف")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalPH_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛PH_cmd)

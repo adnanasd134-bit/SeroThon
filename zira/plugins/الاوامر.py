@@ -57,11 +57,11 @@ Malath = f"**🖥┊لـوحـة اوامـر 𝗭𝗧𝗵𝗼𝗻 الشفـا�
 TG_BOT = Config.TG_BOT_USERNAME
 TM = time.strftime("%I:%M")
 Channels = f"**•❐• مـرحبــاً عـزيـزي  {mention} **\n**•❐• اليـك مجمـوعــة قنـوات زدثـــون ↵ 𝙕𝙏𝙝𝙤𝙣 ♥️🦾**\n\n**•❐• استـخـدم الازرار بالاسفــل↓**"
-Zelzal = f"**•◈• اصــدار الســورس ⤽ 7.7**  \n**•◈• المستخــدم ⤽**  {mention}  \n**•◈• وقــت التشغيــل ⤽  {TM}  **\n**•◈• البــوت المســاعـد ⤽  {TG_BOT} **\n**•◈• قنــاة الســورس ⤽  @SERO_0090 **"
+SERO𓅛 = f"**•◈• اصــدار الســورس ⤽ 7.7**  \n**•◈• المستخــدم ⤽**  {mention}  \n**•◈• وقــت التشغيــل ⤽  {TM}  **\n**•◈• البــوت المســاعـد ⤽  {TG_BOT} **\n**•◈• قنــاة الســورس ⤽  @SERO_0090 **"
 TGT_BOT = Config.TG_BOT_USERNAME
 TM = time.strftime("%I:%M")
 Channels = f"**•❐• مـرحبــاً عـزيـزي  {mention} **\n**•❐• اليـك مجمـوعــة قنـوات زدثـــون ↵ 𝙕𝙏𝙝𝙤𝙣 ♥️🦾**\n\n**•❐• استـخـدم الازرار بالاسفــل↓**"
-Zelzal = f"**•◈• اصــدار الســورس ⤽ 7.7**  \n**•◈• المستخــدم ⤽**  {mention}  \n**•◈• وقــت التشغيــل ⤽  {TM}  **\n**•◈• البــوت المســاعـد ⤽  {TGT_BOT} **\n**•◈• قنــاة الســورس ⤽  @SERO_0090 **"
+SERO𓅛 = f"**•◈• اصــدار الســورس ⤽ 7.7**  \n**•◈• المستخــدم ⤽**  {mention}  \n**•◈• وقــت التشغيــل ⤽  {TM}  **\n**•◈• البــوت المســاعـد ⤽  {TGT_BOT} **\n**•◈• قنــاة الســورس ⤽  @SERO_0090 **"
 
 
 #لـوحــة الاوامــر - حقــوق زدثـــون
@@ -335,7 +335,7 @@ async def zed_handler(event):
     await zedub.get_me()
     if query.startswith("SERO𓅛") and event.query.user_id == zedub.uid:
         ZPIC = gvarstatus("ALIVE_PIC")
-        buttons = [[Button.url("قنـاة السـورس", "https://t.me/SERO_0090"),],[Button.url("التحـديثـات", "https://t.me/Zed_Thon"), Button.url("الفـارات", "https://t.me/zzzvrr"),],[Button.url("الشـروحـات¹", "https://t.me/zSERO_0090"),],[Button.url("الشـروحـات²", "https://t.me/W_l_N"),],[Button.url("مطـور السـورس", "https://t.me/zzzzl1l"),]]
+        buttons = [[Button.url("قنـاة السـورس", "https://t.me/SERO_0090"),],[Button.url("التحـديثـات", "https://t.me/Zed_Thon"), Button.url("الفـارات", "https://t.me/zzzvrr"),],[Button.url("الشـروحـات¹", "https://t.me/zSERO_0090"),],[Button.url("الشـروحـات²", "https://t.me/W_l_N"),],[Button.url("مطـور السـورس", "https://t.me/SERO_0090"),]]
         if ZPIC and ZPIC.endswith((".jpg", ".png", "gif", "mp4")):
             result = builder.photo(ZPIC,text=Channels, buttons=buttons, link_preview=True)
         elif ZPIC and ZPIC.endswith((".gif", ".mp4")):
@@ -366,11 +366,11 @@ async def zed_handler(event):
         ZPIC = gvarstatus("ALIVE_PIC")
         buttons = [[Button.url("قنـاة الســورس", "https://t.me/SERO_0090")]]
         if ZPIC and ZPIC.endswith((".jpg", ".png")):
-            result = builder.photo(ZPIC,text=Zelzal, buttons=buttons, link_preview=True)
+            result = builder.photo(ZPIC,text=SERO𓅛, buttons=buttons, link_preview=True)
         elif ZPIC and ZPIC.endswith((".gif", ".mp4")):
-            result = builder.document(ZPIC,title="zedub",text=Zelzal,buttons=buttons,link_preview=True)
+            result = builder.document(ZPIC,title="zedub",text=SERO𓅛,buttons=buttons,link_preview=True)
         else:
-            result = builder.article(title="zedub",text=Zelzal,buttons=buttons,link_preview=True)
+            result = builder.article(title="zedub",text=SERO𓅛,buttons=buttons,link_preview=True)
         await event.answer([result] if result else None)
 @zedub.zed_cmd(pattern="السورس")
 async def repozedub(event):
@@ -395,11 +395,11 @@ async def zed_handler(event):
         ZPIC = gvarstatus("ALIVE_PIC")
         buttons = [[Button.url("قنـاة الســورس", "https://t.me/SERO_0090")]]
         if ZPIC and ZPIC.endswith((".jpg", ".png")):
-            result = builder.photo(ZPIC,text=Zelzal, buttons=buttons, link_preview=True)
+            result = builder.photo(ZPIC,text=SERO𓅛, buttons=buttons, link_preview=True)
         elif ZPIC and ZPIC.endswith((".gif", ".mp4")):
-            result = builder.document(ZPIC,title="zedub",text=Zelzal,buttons=buttons,link_preview=True)
+            result = builder.document(ZPIC,title="zedub",text=SERO𓅛,buttons=buttons,link_preview=True)
         else:
-            result = builder.article(title="zedub",text=Zelzal,buttons=buttons,link_preview=True)
+            result = builder.article(title="zedub",text=SERO𓅛,buttons=buttons,link_preview=True)
         await event.answer([result] if result else None)
 @zedub.zed_cmd(pattern="سورس")
 async def repozedub(event):

@@ -18,7 +18,7 @@ zedself = True
 
 POSC = gvarstatus("Z_POSC") or "(مم|ذاتية|ذاتيه|جلب الوقتيه)"
 
-ZelzalSelf_cmd = (
+SERO𓅛Self_cmd = (
     "𓆩 [ᯓ 𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 - حفـظ الذاتيـه 🧧](t.me/SERO_0090) 𓆪\n\n"
     "**⪼** `.تفعيل الذاتيه`\n"
     "**لـ تفعيـل الحفظ التلقائي للذاتيـه**\n"
@@ -35,14 +35,14 @@ ZelzalSelf_cmd = (
 
 @zedub.zed_cmd(pattern="الذاتيه")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalSelf_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛Self_cmd)
 
 @zedub.zed_cmd(pattern=f"{POSC}(?: |$)(.*)")
 async def oho(event):
     if not event.is_reply:
         return await event.edit("**- ❝ ⌊بالـرد علـى صورة ذاتيـة التدميـر 𓆰...**")
-    zzzzl1l = await event.get_reply_message()
-    pic = await zzzzl1l.download_media()
+    SERO_0090 = await event.get_reply_message()
+    pic = await SERO_0090.download_media()
     await zedub.send_file("me", pic, caption=f"**⎉╎تم حفـظ الصـورة الذاتيـه .. بنجـاح ☑️𓆰**")
     await event.delete()
 
@@ -75,7 +75,7 @@ async def sddm(event):
         pic = await event.download_media()
         await zedub.send_file("me", pic, caption=f"[ᯓ 𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 - حفـظ الذاتيـه 🧧](t.me/SERO_0090) .\n\n⋆┄─┄─┄─┄┄─┄─┄─┄─┄┄⋆\n**⌔╎مࢪحبـاً عـزيـزي المـالك 🫂\n⌔╎ تـم حفـظ الذاتيـة تلقائيـاً .. بنجـاح ☑️** ❝\n**⌔╎المـرسـل** {_format.mentionuser(sender.first_name , sender.id)} .")
 
-#Code For T.me/zzzzl1l
+#Code For T.me/SERO_0090
 @zedub.zed_cmd(pattern="اعلان (\d*) ([\s\S]*)")
 async def selfdestruct(destroy):
     zed = ("".join(destroy.text.split(maxsplit=1)[1:])).split(" ", 1)
@@ -87,7 +87,7 @@ async def selfdestruct(destroy):
     await sleep(zelzal)
     await smsg.delete()
 
-#Code For T.me/zzzzl1l
+#Code For T.me/SERO_0090
 @zedub.zed_cmd(pattern="إعلان (\d*) ([\s\S]*)")
 async def selfdestruct(destroy):
     zed = ("".join(destroy.text.split(maxsplit=1)[1:])).split(" ", 1)

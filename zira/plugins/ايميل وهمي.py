@@ -28,12 +28,12 @@ from ..helpers.utils import reply_id
 plugin_category = "البوت"
 
 
-# code by t.me/zzzzl1l
+# code by t.me/SERO_0090
 @zedub.zed_cmd(pattern="بريد$")
 async def zelzal_gpt(event):
-    chat = "@TeMail_Robot" # code by t.me/zzzzl1l
+    chat = "@TeMail_Robot" # code by t.me/SERO_0090
     zed = await edit_or_reply(event, "**⎉╎جـار إنشـاء ايميـل وهمـي 📧...**")
-    async with borg.conversation(chat) as conv: # code by t.me/zzzzl1l
+    async with borg.conversation(chat) as conv: # code by t.me/SERO_0090
         try:
             await conv.send_message("/start")
             await conv.get_response()
@@ -60,12 +60,12 @@ async def zelzal_gpt(event):
 
 
 
-# code by t.me/zzzzl1l
+# code by t.me/SERO_0090
 @zedub.zed_cmd(pattern="الوارد$")
 async def zelzal_gpt(event):
-    chat = "@TeMail_Robot" # code by t.me/zzzzl1l
+    chat = "@TeMail_Robot" # code by t.me/SERO_0090
     zed = await edit_or_reply(event, "**⎉╎جـار جلب رسائـل البريـد 📬...**")
-    async with borg.conversation(chat) as conv: # code by t.me/zzzzl1l
+    async with borg.conversation(chat) as conv: # code by t.me/SERO_0090
         try:
             await conv.send_message("/start")
             await conv.get_response()

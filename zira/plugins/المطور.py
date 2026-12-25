@@ -19,7 +19,7 @@ LOGS = logging.getLogger(__name__)
 
 ZDEV = gvarstatus("sudoenable") or "true"
 
-ZelzalDV_cmd = (
+SERO𓅛DV_cmd = (
     "[ᯓ SEROTHON - اوامــر المطـور المســاعد](t.me/SERO_0090) .\n\n"
     "**⎉╎قائـمـه اوامـر رفـع المطـور المسـاعـد 🧑🏻‍💻✅ 🦾 :** \n"
     "**- اضغـط ع الامـر للنسـخ ثـم استخـدمهـا بالتـرتيـب** \n\n"
@@ -466,6 +466,6 @@ zedub.loop.create_task(_init())
 # Copyright (C) 2022 Zed-Thon . All Rights Reserved
 @zedub.zed_cmd(pattern="المساعد")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalDV_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛DV_cmd)
 
 

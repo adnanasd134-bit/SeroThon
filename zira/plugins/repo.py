@@ -30,11 +30,11 @@ Warn = "تخمـط بـدون ذكـر المصـدر - ابلعــك نعــ�
 REPO_SEARCH_STRING = "<b>╮ جـارِ التحميـل مـن كيثـاب ...♥️╰</b>"
 REPO_NOT_FOUND = "<b>⎉╎عـذراً .. لـم استطـع ايجـاد المطلـوب</b>"
 # =========================================================== #
-#                                      زلـــزال الهيبـــه - T.me/zzzzl1l                                  #
+#                                      زلـــزال الهيبـــه - T.me/SERO_0090                                  #
 # =========================================================== #
 
 
-#Write Code By T.me/zzzzl1l
+#Write Code By T.me/SERO_0090
 @zedub.zed_cmd(pattern="repo(?:\s|$)([\s\S]*)")
 async def zelzal2(event):
     zelzal = event.pattern_match.group(1)

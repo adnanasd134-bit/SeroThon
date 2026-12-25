@@ -33,7 +33,7 @@ plugin_category = "الخدمات"
 LOGS = logging.getLogger(__name__)
 
 
-ZelzalWF_cmd = (
+SERO𓅛WF_cmd = (
     "𓆩 [𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 - اوامـر الـردود / والتـرحيب](t.me/SERO_0090) 𓆪\n\n"
     "**✾╎قائـمه اوامـر الـردود 🦾 :** \n\n"
     "**⎞𝟏⎝** `.رد`\n"
@@ -65,11 +65,11 @@ ZelzalWF_cmd = (
 # Copyright (C) 2022 Zed-Thon . All Rights Reserved
 @zedub.zed_cmd(pattern="الردود")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalWF_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛WF_cmd)
 
 @zedub.zed_cmd(pattern="الترحيب")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalWF_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛WF_cmd)
 
 
 @zedub.zed_cmd(incoming=True)
@@ -260,7 +260,7 @@ async def on_all_snip_delete(event):
 @zedub.on(events.ChatAction)
 async def _(event):
     cws = get_current_welcome_settings(event.chat_id)
-    if gvarstatus("TIME_STOP") is not None: #Code by T.me/zzzzl1l
+    if gvarstatus("TIME_STOP") is not None: #Code by T.me/SERO_0090
         zedstop = gvarstatus("TIME_STOP")
         now = datetime.datetime.now().time()
         if datetime.time(f"{zedstop}", 0) <= now < datetime.time(6, 0):

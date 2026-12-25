@@ -1,6 +1,6 @@
 # تعريب وتحديث فريق زدثــون
 # SERO UsetBot T.me/ZedThon
-# Devolper ZelZal T.me/zzzzl1l
+# Devolper ZelZal T.me/SERO_0090
 import asyncio
 import logging
 

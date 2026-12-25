@@ -22,7 +22,7 @@ plugin_category = "الخدمات"
 SPAM = gvarstatus("Z_SPAM") or "(مؤقت|مكرر)"
 UNSPAM = gvarstatus("Z_UNSPAM") or "(ايقاف مؤقت|ايقاف مكرر)"
 
-ZelzalSP_cmd = (
+SERO𓅛SP_cmd = (
     "𓆩 [𝗦𝗼𝘂𝗿𝗰𝗲 𝗭𝗧𝗵𝗼𝗻 - اوامـر السبـام والتكـرار](t.me/SERO_0090) 𓆪\n\n"
     "`.كرر` + عـدد + كلمـه\n"
     "**⪼ لـ تكـرار كلمـه معينـه لعـدد معيـن من المـرات**\n\n"
@@ -383,4 +383,4 @@ async def spammer(event):
 # Copyright (C) 2022 Zed-Thon . All Rights Reserved
 @zedub.zed_cmd(pattern="التكرار")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalSP_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛SP_cmd)

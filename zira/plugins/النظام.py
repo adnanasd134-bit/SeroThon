@@ -527,13 +527,13 @@ async def _(event):
 
 
 @zedub.zed_cmd(pattern="تاريخ التنصيب$")
-async def zeddd(event): # Code By T.me/zzzzl1l
+async def zeddd(event): # Code By T.me/SERO_0090
     uname = platform.uname()
     zedt = "**- تاريخ تنصيبـك لـ بـوت زدثـــون - 𓆩𝙎𝙊𝙐𝙍𝘾𝞝 𝙕𝞝𝘿𓆪**\n\n"
-    if gvarstatus("z_date") is not None: # Code By T.me/zzzzl1l
+    if gvarstatus("z_date") is not None: # Code By T.me/SERO_0090
         zzd = gvarstatus("z_date")
         zzt = gvarstatus("z_time")
-    else: # Code By T.me/zzzzl1l
+    else: # Code By T.me/SERO_0090
         boot_time_timestamp = psutil.boot_time()
         bt = datetime.fromtimestamp(boot_time_timestamp)
         zzd = f"{bt.day}/{bt.month}/{bt.year}"

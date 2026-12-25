@@ -152,7 +152,7 @@ async def shazamcmd(event):
         await delete_conv(event, chat, purgeflag)
 
 
-# Code by T.me/zzzzl1l
+# Code by T.me/SERO_0090
 @zedub.zed_cmd(pattern=".ff(?:\s|$)([\s\S]*)")
 async def zelzal_song(event):
     song = event.pattern_match.group(1)

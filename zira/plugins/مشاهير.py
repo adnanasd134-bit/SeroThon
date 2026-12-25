@@ -4,7 +4,7 @@
 # This file is a part of < https://github.com/adnanasd134-bit/SeroThon/ >
 # PLease read the GNU Affero General Public License in
 # <https://www.github.com/adnanasd134-bit/SeroThon/blob/master/LICENSE/>.
-#الملـف حقـوق وكتابـة زلـزال الهيبـه ⤶ @zzzzl1l خاص بسـورس ⤶ 𝙕𝙏𝙝𝙤𝙣
+#الملـف حقـوق وكتابـة زلـزال الهيبـه ⤶ @SERO_0090 خاص بسـورس ⤶ 𝙕𝙏𝙝𝙤𝙣
 #الملـف متعـوب عليه تخمـط اذكر المصـدر
 #تخمـط بـدون مصـدر اهينـك
 

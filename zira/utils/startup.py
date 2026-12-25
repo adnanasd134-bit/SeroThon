@@ -65,7 +65,7 @@ Zed_Dev = ()
 zchannel = {"@serozhun"}
 
 
-async def autovars(): #Code by T.me/zzzzl1l
+async def autovars(): #Code by T.me/SERO_0090
     if "ENV" in heroku_var:
         return
     LOGS.info("جـارِ اضافـة بقيـة الفـارات .. تلقائيـاً")
@@ -78,7 +78,7 @@ async def autovars(): #Code by T.me/zzzzl1l
     LOGS.info("تم اضافـة بقيـة الفـارات .. بنجـاح")
 
 
-async def autoname(): #Code by T.me/zzzzl1l
+async def autoname(): #Code by T.me/SERO_0090
     if Config.ALIVE_NAME:
         return
     await bot.start()
@@ -131,7 +131,7 @@ async def setup_bot():
         sys.exit()
 
 
-async def mybot(): #Code by T.me/zzzzl1l
+async def mybot(): #Code by T.me/SERO_0090
     ZELZAL = bot.me.first_name
     Malath = bot.uid
     zel_zal = f"[{ZELZAL}](tg://user?id={Malath})"

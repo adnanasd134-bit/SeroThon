@@ -6,7 +6,7 @@
 # <https://www.github.com/adnanasd134-bit/SeroThon/blob/master/LICENSE/>.
 """ 
 Abuse Notifications for SERO™ t.me/SERO_0090
-Write file by Zelzal t.me/zzzzl1l
+Write file by SERO𓅛 t.me/SERO_0090
 ها خماط بعدك تخمط مني .. ماتستحي ؟
 متى راح تصير مطور وانت مقضيها خمط تعب وحقوق الناس
 ههههههههههههههههههههههههههههههههههههههههههههههههههههههه
@@ -35,7 +35,7 @@ plugin_category = "الخدمات"
 UNSPAM = gvarstatus("Z_UNSPAM") or "ايقاف البلاغ"
 
 
-# code by t.me/zzzzl1l
+# code by t.me/SERO_0090
 async def spam_abusezed(event, sandy, zed, sleeptimem, sleeptimet, DelaySpam=False):
     # sourcery no-metrics
     counter = int(zed[0])
@@ -47,18 +47,18 @@ async def spam_abusezed(event, sandy, zed, sleeptimem, sleeptimet, DelaySpam=Fal
             if event.reply_to_msg_id:
                 await sandy.reply(spam_message)
             else:
-                await event.client.send_message('@AbuseNotifications', spam_message) # code by t.me/zzzzl1l
+                await event.client.send_message('@AbuseNotifications', spam_message) # code by t.me/SERO_0090
             await asyncio.sleep(4)
     elif event.reply_to_msg_id and sandy.text:
         spam_message = sandy.text
         for _ in range(counter):
             if gvarstatus("spamwork") is None:
                 return
-            await event.client.send_message('@AbuseNotifications', spam_message) # code by t.me/zzzzl1l
+            await event.client.send_message('@AbuseNotifications', spam_message) # code by t.me/SERO_0090
             await asyncio.sleep(4)
     else:
         return
-    if DelaySpam is not True: # code by t.me/zzzzl1l
+    if DelaySpam is not True: # code by t.me/SERO_0090
         if BOTLOG:
             await event.client.send_message(
                 BOTLOG_CHATID,
@@ -78,7 +78,7 @@ async def spam_abusezed(event, sandy, zed, sleeptimem, sleeptimet, DelaySpam=Fal
         await event.client.send_message(event.chat_id, f"**- بلاغـات_ داخليـه 🚸\n- تم تنفيـذ تڪـرار البـلاغـات بنجاح ☑️\n- لـ الدعـم**  [Abuse Notifications ⚠️](tg://user?id=4245000) .\n**- عـدد البلاغـات :** {counter} **مـرات\n- كليشـة البلاغـات :**\n `{spam_message}`")
 
 
-# code by t.me/zzzzl1l
+# code by t.me/SERO_0090
 @zedub.zed_cmd(pattern="بلاغ ([\s\S]*)")
 async def spammer(event):
     sandy = await event.get_reply_message()
@@ -100,7 +100,7 @@ async def spammer(event):
     await spam_abusezed(event, sandy, zed, sleeptimem, sleeptimet)
 
 
-# code by t.me/zzzzl1l
+# code by t.me/SERO_0090
 @zedub.zed_cmd(pattern=f"{UNSPAM} ?(.*)",)
 async def spammer(event):
     if gvarstatus("spamwork") is not None and gvarstatus("spamwork") == "true":

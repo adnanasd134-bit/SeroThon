@@ -8,7 +8,7 @@
 """ وصـف الملـف : اوامـر اضـافة الفـارات باللغـة العربيـة كـاملة ولا حـرف انكلـش🤘 تخمـط اذكـر المصـدر يولـد
 اضـافة فـارات صـورة ( الحمايـة - الفحـص - الوقتـي ) بـ امـر واحـد فقـط
 حقـوق للتـاريخ : @SERO_0090
-@zzzzl1l - كتـابـة الملـف :  زلــزال الهيبــه"""
+@SERO_0090 - كتـابـة الملـف :  زلــزال الهيبــه"""
 #زلـزال_الهيبـه يولـد هههههههههههههههههههههههههه
 import asyncio
 import math
@@ -59,7 +59,7 @@ def resize_image(image):
     im.save(image, "PNG")
 
 
-ZelzalVP_cmd = (
+SERO𓅛VP_cmd = (
     "𓆩 [𝗭𝗧𝗵𝗼𝗻 𝗖𝗼𝗻𝗳𝗶𝗴 𝗩𝗮𝗿𝘀 - اوامـر الفـارات](t.me/SERO_0090) 𓆪\n\n"
     "**⎉╎قائـمه اوامر تغييـر فـارات الصـور بأمـر واحـد فقـط - لـ اول مـره ع سـورس تليثـون يوزر بـوت 🦾 :** \n\n"
     "⪼ `.اضف صورة الحماية` بالـرد ع صـورة او ميديـا\n\n"
@@ -1367,8 +1367,8 @@ async def variable(event):
 # Copyright (C) 2022 Zed-Thon . All Rights Reserved
 @zedub.zed_cmd(pattern="اوامر الفارات")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalVP_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛VP_cmd)
 
 @zedub.zed_cmd(pattern="الفارات")
 async def cmd(zelzallll):
-    await edit_or_reply(zelzallll, ZelzalVP_cmd)
+    await edit_or_reply(zelzallll, SERO𓅛VP_cmd)

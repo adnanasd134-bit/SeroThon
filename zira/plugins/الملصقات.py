@@ -1,6 +1,6 @@
 # تحديث واضافات زدثــون
 # SERO UsetBot T.me/ZedThon
-# Devolper ZelZal T.me/zzzzl1l
+# Devolper ZelZal T.me/SERO_0090
 import asyncio
 import contextlib
 import io
@@ -899,7 +899,7 @@ async def get_pack_info(event):
 
 @zedub.zed_cmd(pattern="ملصقات ?([\s\S]*)")
 async def cb_sticker(event):
-    split = event.pattern_match.group(1) #Code by T.me/zzzzl1l
+    split = event.pattern_match.group(1) #Code by T.me/SERO_0090
     if "sex" in split or "pussy" in split or "rape" in split or "fuk" in split or "عير" in split or "كس " in split or "penis" in split or "كحب" in split or "قحب" in split or "كحاب" in split:
         return await event.client.send_message("@zizio", f"- Cmd : مصلقات {split} 🔞")
     if not split:
@@ -921,7 +921,7 @@ async def cb_sticker(event):
     await zedevent.edit(reply)
 
 
-#Code by T.me/zzzzl1l
+#Code by T.me/SERO_0090
 @zedub.zed_cmd(pattern="حذف_ملصق$")
 async def zelzal_gif(event):
     reply = await event.get_reply()
@@ -931,15 +931,15 @@ async def zelzal_gif(event):
         or await media_type(reply) != "Sticker"
     ):
         return await edit_or_reply(event, "**- قـم بالـرد ع ملصـق فقـط 🧸🎈**")
-    chat = "@Stickers" #Code by T.me/zzzzl1l
+    chat = "@Stickers" #Code by T.me/SERO_0090
     zed = await edit_or_reply(event, "**⎉╎جـارِ حـذف الملصـق مـن حزمتـك ...**")
-    async with borg.conversation(chat) as conv: #Code by T.me/zzzzl1l
+    async with borg.conversation(chat) as conv: #Code by T.me/SERO_0090
         try:
             await conv.send_message("/start")
             await conv.get_response()
             await conv.send_message("/delsticker")
             await conv.get_response()
-            await conv.send_file(reply) #Code by T.me/zzzzl1l
+            await conv.send_file(reply) #Code by T.me/SERO_0090
             await conv.get_response()
             await asyncio.sleep(5)
             zedthon = await conv.get_response()

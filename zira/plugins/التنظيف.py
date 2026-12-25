@@ -100,7 +100,7 @@ async def delete_it(event):
         "مثــال": "{tr}del 2",
     },
 )
-async def delete_it(event): #Code by T.me/zzzzl1l
+async def delete_it(event): #Code by T.me/SERO_0090
     "To delete replied message."
     input_str = event.pattern_match.group(1).strip()
     msg_src = await event.get_reply_message()
@@ -198,9 +198,9 @@ async def purge_to(event):
 @zedub.zed_cmd(pattern="حذف رسائلي")
 async def purgeme(event):
     message = event.text
-    if message: #Code by T.me/zzzzl1l
+    if message: #Code by T.me/SERO_0090
         count = int(message[12:])
-    else: #Code by T.me/zzzzl1l
+    else: #Code by T.me/SERO_0090
         count = int(10000)
     i = 1
     async for message in event.client.iter_messages(event.chat_id, from_user="me"):
