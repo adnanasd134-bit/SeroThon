@@ -16,14 +16,17 @@ try:
 except Exception:
     traceback.print_exc()
     raise
+heroku_var = None
+VPS_NOLOAD = False
 
 __version__ = "3.3.2"
-__license__ = "حقـوق سـورس زدثــون"
-__author__ = "زدثــون <https://t.me>"
+__license__ = "حقـوق سـورس شيرو"
+__author__ = "شيرو <https://t.me/serozhun>"
+
 __copyright__ = "SERO Source (C) 2020 - 2024  " + __author__
 
 zedub.version = __version__
-LOGS = logging.getLogger("زدثــون")
+LOGS = logging.getLogger("شيرو")
 bot = zedub
 
 StartTime = time.time()
