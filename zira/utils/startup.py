@@ -42,6 +42,7 @@ from .tools import create_supergroup
 ENV = bool(os.environ.get("ENV", False))
 LOGS = logging.getLogger("شيرو")
 cmdhr = Config.COMMAND_HAND_LER
+heroku_var = None
 
 heroku_api = "https://api.heroku.com"
 if Config.HEROKU_APP_NAME is not None and Config.HEROKU_API_KEY is not None:
