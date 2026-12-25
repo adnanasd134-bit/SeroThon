@@ -1,4 +1,3 @@
-
 Telethon
 googletrans==3.1.0a0
 git+https://github.com/yt-dlp/yt-dlp
@@ -9,4 +8,19 @@ psycopg[binary]
 sqlalchemy_json
 moviepy==1.0.3
 youtube-search-python
-
+lyricsgenius
+emoji==1.7.0
+fontTools
+Pillow
+pytz
+requests
+heroku3
+aiohttp
+flask
+ujson
+urlextract
+jikanpy
+html-telegraph-poster
+markdown
+motor
+colour
