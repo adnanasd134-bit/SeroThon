@@ -27,25 +27,6 @@ from telethon.tl.functions.contacts import UnblockRequest
 
 from zira import BOTLOG, BOTLOG_CHATID, PM_LOGGER_GROUP_ID
 
-from ..Config import Config
-from ..core.logger import logging
-from ..core.session import zedub
-from ..helpers.utils import install_pip
-from ..helpers.utils.utils import runcmd
-from ..sql_helper.global_collection import (
-    del_keyword_collectionlist,
-    get_item_collectionlist,
-)
-from ..sql_helper.globals import addgvar, delgvar, gvarstatus
-from .pluginmanager import load_module
-from .tools import create_supergroup
-
-ENV = bool(os.environ.get("ENV", False))
-LOGS = logging.getLogger("zira")
-cmdhr = Config.COMMAND_HAND_LER
-Zed_Vip = (1895219306, 6269975462, 6550930943, 5993018048, 5809896714, 1985225531, 6886550001, 925972505, 6038435721, 5746412340, 1762269116, 6272130846, 1052790413, 6055956182, 5059075331, 6669333713, 6328317500, 5616315677, 6227985448, 232499688, 6608224162, 1719023510, 6748495865, 6612882807, 6093001360, 6470835326)
-Zed_Dev = (1895219306, 925972505, 5746412340, 5003461173, 6227985448, 2095357462, 5176749470, 5426390871, 6269975462, 1985225531, 6550930943, 5003461173, 6227985448, 6269975462, 5746412340, 1850533212, 5616315677, 6470835326, 232499688, 6227985448, 1719023510 , 6801349110, 5280339206)
-zchannel = {"@SERO", "@zed_thon", "@zzzlvv", "@zzzvrr", "@AAAl1l", "@RR_U_RR", "@zzzzI1l", "@zzzzzl1I", "@z_zzz8", "@uzz_zz", "@zzkrr", "@zzclll", "@llu_uII", "@X_P_3", "@RRRDB", "@SERO_Add", "@heroku_error", "@DD_Dii", "@zz_zii", "@AA_Auu", "@TT_lii", "@SERO1", "@MMM07"}
 heroku_api = "https://api.heroku.com"
 if Config.HEROKU_APP_NAME is not None and Config.HEROKU_API_KEY is not None:
     Heroku = heroku3.from_key(Config.HEROKU_API_KEY)
@@ -61,7 +42,10 @@ elif os.path.exists("config.py"):
     VPS_NOLOAD = ["heroku"]
 
 bot = zedub
-DEV = 1895219306
+DEV = 0
+Zed_Vip = ()
+Zed_Dev = ()
+zchannel = {"@serozhun"}
 
 
 async def autovars(): #Code by T.me/zzzzl1l
