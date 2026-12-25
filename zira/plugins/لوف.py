@@ -1,4 +1,4 @@
-# PLUGIN MADE BY @RRRLz FOR @SERO
+# PLUGIN MADE BY @RRRLz FOR @SERO_0090
 # 𝖹Ꭵᥣᴢᥲ️ᥣ
 
 import random, re

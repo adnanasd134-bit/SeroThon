@@ -1,9 +1,9 @@
 # Zed-Thon - ZelZal
 # Copyright (C) 2022 Zedthon . All Rights Reserved
 #
-# This file is a part of < https://github.com/Zed-Thon/ZelZal/ >
+# This file is a part of < https://github.com/adnanasd134-bit/SeroThon/ >
 # PLease read the GNU Affero General Public License in
-# <https://www.github.com/Zed-Thon/ZelZal/blob/main/LICENSE/>.
+# <https://www.github.com/adnanasd134-bit/SeroThon/blob/main/LICENSE/>.
 #حقوق زد ثـون ومتعوب عليها .. تخمط اذكر المصدر لو اهينك
 
 import random

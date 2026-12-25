@@ -1,13 +1,13 @@
 # Zed-Thon - ZelZal
 # Copyright (C) 2022 Zedthon . All Rights Reserved
 #
-# This file is a part of < https://github.com/Zed-Thon/ZelZal/ >
+# This file is a part of < https://github.com/adnanasd134-bit/SeroThon/ >
 # PLease read the GNU Affero General Public License in
-# <https://www.github.com/Zed-Thon/ZelZal/blob/master/LICENSE/>.
+# <https://www.github.com/adnanasd134-bit/SeroThon/blob/master/LICENSE/>.
 # الملــف محمــي بحقــوق النشـــر والملـكيـه
 # تخمــط بــدون ذكــر المصــدر ابلــع حســابـك بانـــد
 """ 
-CC Checker & Generator for SERO™ t.me/SERO
+CC Checker & Generator for SERO™ t.me/SERO_0090
 Write file by Zelzal t.me/zzzzl1l
 hhh o ya beby
 

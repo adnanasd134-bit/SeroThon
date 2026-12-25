@@ -47,7 +47,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "مصر" or ZELZAL == "القاهرة" or ZELZAL == "القاهره":
@@ -75,7 +75,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "بغداد" or ZELZAL == "العراق":
@@ -103,7 +103,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "دمشق" or ZELZAL == "سوريا":
@@ -131,7 +131,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "الدوحه" or ZELZAL == "قطر":
@@ -159,7 +159,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "مسقط" or ZELZAL == "سلطنه عمان":
@@ -187,7 +187,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "مكه" or ZELZAL == "السعوديه":
@@ -215,7 +215,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "بيروت" or ZELZAL == "لبنان":
@@ -243,7 +243,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "عمان" or ZELZAL == "الاردن":
@@ -271,7 +271,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "الرباط" or ZELZAL == "المغرب":
@@ -299,7 +299,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "الخرطوم" or ZELZAL == "السودان":
@@ -327,7 +327,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "بنغازي" or ZELZAL == "ليبيا":
@@ -355,7 +355,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "تونس":
@@ -383,7 +383,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
     elif ZELZAL == "ازمير" or ZELZAL == "اسطنبول" or ZELZAL == "انقره" or ZELZAL == "تركيا":
@@ -411,7 +411,7 @@ async def get_adzan(adzan):
 	            \n<b>المـغرب  : <b>{result['results']['datetime'][0]['times']['Maghrib']}</b>\
 	            \n<b>العشـاء     : <b>{result['results']['datetime'][0]['times']['Isha']}</b>\
 	            \n<b>منتـصف الليل : <b>{result['results']['datetime'][0]['times']['Midnight']}</b>\
-		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO\
+		        \n\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡╎@SERO_0090\
 	    "
 	    await edit_or_reply(adzan, zedthonresult, "html")
 

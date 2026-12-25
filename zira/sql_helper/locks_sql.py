@@ -1,9 +1,9 @@
 # Zed-Thon
 # Copyright (C) 2022 Zed-Thon . All Rights Reserved
 #
-# This file is a part of < https://github.com/Zed-Thon/ZelZal/ >
+# This file is a part of < https://github.com/adnanasd134-bit/SeroThon/ >
 # PLease read the GNU Affero General Public License in
-# <https://www.github.com/Zed-Thon/ZelZal/blob/master/LICENSE/>.
+# <https://www.github.com/adnanasd134-bit/SeroThon/blob/master/LICENSE/>.
 from sqlalchemy import Column, String, Boolean
 
 from . import BASE, SESSION

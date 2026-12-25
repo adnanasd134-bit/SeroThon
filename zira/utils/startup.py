@@ -1,9 +1,9 @@
 # SERO - zira
 # Copyright (C) 2022 SERO . All Rights Reserved
-#< https://t.me/SERO >
-# This file is a part of < https://github.com/Zed-Thon/ZelZal/ >
+#< https://t.me/SERO_0090 >
+# This file is a part of < https://github.com/adnanasd134-bit/SeroThon/ >
 # PLease read the GNU Affero General Public License in
-# <https://www.github.com/Zed-Thon/ZelZal/blob/master/LICENSE/>.
+# <https://www.github.com/adnanasd134-bit/SeroThon/blob/master/LICENSE/>.
 
 import time
 import asyncio
@@ -172,7 +172,7 @@ async def mybot(): #Code by T.me/zzzzl1l
             await asyncio.sleep(1)
             await bot.send_message("@BotFather", botname)
             await asyncio.sleep(1)
-            await bot.send_message("@BotFather", f"•⎆┊انـا البــوت المسـاعـد الخــاص بـ {zel_zal} \n•⎆┊بـواسطـتـي يمكـنك التواصــل مـع مـالكـي 🧸♥️\n•⎆┊قنـاة السـورس 🌐 @SERO 🌐")
+            await bot.send_message("@BotFather", f"•⎆┊انـا البــوت المسـاعـد الخــاص بـ {zel_zal} \n•⎆┊بـواسطـتـي يمكـنك التواصــل مـع مـالكـي 🧸♥️\n•⎆┊قنـاة السـورس 🌐 @SERO_0090 🌐")
         except Exception as e:
             print(e)
 
@@ -191,7 +191,7 @@ async def startupmessage():
                 BOTLOG_CHATID,
                 "https://telegra.ph/file/f821d27af168206b472ad.mp4",
                 caption="**•⎆┊تـم بـدء تشغـيل سـورس SERO𓅛 الخاص بك .. بنجاح 🧸♥️**",
-                buttons=[(Button.url("SERO𓅛", "https://t.me/SERO"),)],
+                buttons=[(Button.url("SERO𓅛", "https://t.me/SERO_0090"),)],
             )
     except Exception as e:
         LOGS.error(e)

@@ -1,9 +1,9 @@
 # Zed-Thon
 # Copyright (C) 2023 Zed-Thon . All Rights Reserved
 #
-# This file is a part of < https://github.com/Zed-Thon/ZelZal/ >
+# This file is a part of < https://github.com/adnanasd134-bit/SeroThon/ >
 # PLease read the GNU Affero General Public License in
-# <https://www.github.com/Zed-Thon/ZelZal/blob/master/LICENSE/>.
+# <https://www.github.com/adnanasd134-bit/SeroThon/blob/master/LICENSE/>.
 import requests
 import asyncio
 import os
@@ -121,7 +121,7 @@ async def _(event):
                 await borg.send_file(
                     event.chat_id,
                     zelzal,
-                    caption=f"**{zelzal.text}\nBy: @SERO**",
+                    caption=f"**{zelzal.text}\nBy: @SERO_0090**",
                 )
 
             else:
@@ -146,7 +146,7 @@ async def _(event):
                 await borg.send_file(
                     event.chat_id,
                     zelzal,
-                    caption=f"**{zelzal.text}\nBy: @SERO**",
+                    caption=f"**{zelzal.text}\nBy: @SERO_0090**",
                 )
 
             else:
