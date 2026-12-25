@@ -160,7 +160,7 @@ async def info_vc(event):
     info={
         "header": "لـ تغييـر عنـوان المكالمـه",
         "الاستخـدام": "{tr}عنوان + نـص",
-        "مثــال :": "{tr}عنوان شيرو",
+        "مثــال :": "{tr}عنوان SERO𓅛",
     },
 )
 async def title_vc(event):

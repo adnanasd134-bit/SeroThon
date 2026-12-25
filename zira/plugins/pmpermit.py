@@ -13,7 +13,7 @@ async def enable_pm(event):
     if gvarstatus("PMPERMIT") == "true":
         return await edit_or_reply(event, "**- حماية الخاص مفعّلة بالفعل ✅**")
     addgvar("PMPERMIT", "true")
-    await edit_or_reply(event, "**- تم تفعيل حماية الخاص لسورس شيرو بنجاح 🛡️**")
+    await edit_or_reply(event, "**- تم تفعيل حماية الخاص لسورس SERO𓅛 بنجاح 🛡️**")
 
 @zedub.zed_cmd(pattern="تعطيل الحماية$")
 async def disable_pm(event):
@@ -63,7 +63,7 @@ async def pm_guard(event):
         WARNS.pop(sender.id, None)
     else:
         await event.reply(
-            f"**⚠️ تنبيه حماية سورس شيرو (SeroThon)**\n\n"
+            f"**⚠️ تنبيه حماية سورس SERO𓅛 (SERO𓅛)**\n\n"
             f"- يرجى عدم إرسال رسائل متكررة حتى يتم الرد عليك.\n"
             f"- التحذير: **{count} من 3** (سيتم حظرك تلقائياً عند التحذير الرابع)."
         )

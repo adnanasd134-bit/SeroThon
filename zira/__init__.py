@@ -23,13 +23,13 @@ builtins.VPS_NOLOAD = []
 builtins.heroku_var = None
 
 __version__ = "3.3.2"
-__license__ = "حقـوق سـورس شيرو"
-__author__ = "شيرو <https://t.me/serozhun>"
+__license__ = "حقـوق سـورس SERO𓅛"
+__author__ = "SERO𓅛 <https://t.me/serozhun>"
 
 __copyright__ = "SERO Source (C) 2020 - 2024  " + __author__
 
 zedub.version = __version__
-LOGS = logging.getLogger("شيرو")
+LOGS = logging.getLogger("SERO𓅛")
 bot = zedub
 
 StartTime = time.time()

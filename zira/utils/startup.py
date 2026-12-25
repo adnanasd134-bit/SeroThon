@@ -40,7 +40,7 @@ from .pluginmanager import load_module
 from .tools import create_supergroup
 
 ENV = bool(os.environ.get("ENV", False))
-LOGS = logging.getLogger("شيرو")
+LOGS = logging.getLogger("SERO𓅛")
 cmdhr = Config.COMMAND_HAND_LER
 heroku_var = None
 
@@ -190,7 +190,7 @@ async def startupmessage():
             Config.ZEDUBLOGO = await zedub.tgbot.send_file(
                 BOTLOG_CHATID,
                 "https://telegra.ph/file/f821d27af168206b472ad.mp4",
-                caption="**•⎆┊تـم بـدء تشغـيل سـورس شيرو الخاص بك .. بنجاح 🧸♥️**",
+                caption="**•⎆┊تـم بـدء تشغـيل سـورس SERO𓅛 الخاص بك .. بنجاح 🧸♥️**",
                 buttons=[(Button.url("SERO𓅛", "https://t.me/SERO"),)],
             )
     except Exception as e:

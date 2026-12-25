@@ -395,7 +395,7 @@ async def _(event):
                 ],
                 [
                     Button.inline("سورس", data="sourcevr"),
-                    Button.inline("شيرو", data="zedvr"),
+                    Button.inline("SERO𓅛", data="zedvr"),
                 ],
                 [
                     Button.inline("الاذاعه", data="ethaavr"),
@@ -677,13 +677,13 @@ async def _(event):
     await event.edit(
         """[ᯓ 𝗭𝗧𝗵𝗼𝗻 𝗨𝘀𝗲𝗿𝗯𝗼𝘁 - اوامــر البـــوت 🦾🤖](t.me/SERO) .
 **- الامـر :**
-**⪼** `.شيرو`
+**⪼** `.SERO𓅛`
 
 **- الوصـف :**
 لـ عـرض قنـوات السـورس
 
 **- الاستخـدام :**
-ارسـل الامـر   `.شيرو`""",
+ارسـل الامـر   `.SERO𓅛`""",
         buttons=[
             [Button.inline("رجوع", data="botvr")],
         ],
