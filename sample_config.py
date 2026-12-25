@@ -32,7 +32,8 @@ class Config(object):
     TZ = os.environ.get("TZ", "Asia/Baghdad")
     # set this with required zed repo link
     UPSTREAM_REPO = os.environ.get(
-        "UPSTREAM_REPO", "https://github.com/Zilzalll/SERO"
+            "UPSTREAM_REPO", "https://github.com/adnanasd134-bit/SeroThon"
+
     )
     # External plugins repo
     EXTERNAL_REPO = os.environ.get("EXTERNAL_REPO", None)
@@ -68,13 +69,13 @@ class Config(object):
     )
     VPS_NOLOAD = []
 
-    #فارات زدثــون
+    #فارات شيرو
     CUSTOM_ALIVE_TEXT = os.environ.get("CUSTOM_ALIVE_TEXT", None)
     CUSTOM_ALIVE_EMOJI = os.environ.get("CUSTOM_ALIVE_EMOJI", None)
     CUSTOM_ALIVE_EMZED = os.environ.get("CUSTOM_ALIVE_EMZED", None)
     CUSTOM_PMPERMIT = os.environ.get("CUSTOM_PMPERMIT", None)
-    ZELZAL_Z = int(1338009605)
-    ZELZAL_A = int(os.environ.get("ZELZAL_A") or -1001338009605)
+    ZELZAL_Z = int(8725761305)
+    ZELZAL_A = int(os.environ.get("ZELZAL_A") or 0)
     ALIVE_PIC = os.environ.get("ALIVE_PIC", None)
     BOT_PIC = os.environ.get("BOT_PIC", None)
     ZED_MEDIA = os.environ.get("ZED_MEDIA", None)
