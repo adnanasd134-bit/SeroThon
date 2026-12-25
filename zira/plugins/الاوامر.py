@@ -335,7 +335,7 @@ async def zed_handler(event):
     await zedub.get_me()
     if query.startswith("SERO𓅛") and event.query.user_id == zedub.uid:
         ZPIC = gvarstatus("ALIVE_PIC")
-        buttons = [[Button.url("قنـاة السـورس", "https://t.me/SERO"),],[Button.url("التحـديثـات", "https://t.me/Zed_Thon"), Button.url("الفـارات", "https://t.me/zzzvrr"),],[Button.url("الشـروحـات¹", "https://t.me/zzzlvv"),],[Button.url("الشـروحـات²", "https://t.me/W_l_N"),],[Button.url("مطـور السـورس", "https://t.me/zzzzl1l"),]]
+        buttons = [[Button.url("قنـاة السـورس", "https://t.me/SERO"),],[Button.url("التحـديثـات", "https://t.me/Zed_Thon"), Button.url("الفـارات", "https://t.me/zzzvrr"),],[Button.url("الشـروحـات¹", "https://t.me/zSERO_0090"),],[Button.url("الشـروحـات²", "https://t.me/W_l_N"),],[Button.url("مطـور السـورس", "https://t.me/zzzzl1l"),]]
         if ZPIC and ZPIC.endswith((".jpg", ".png", "gif", "mp4")):
             result = builder.photo(ZPIC,text=Channels, buttons=buttons, link_preview=True)
         elif ZPIC and ZPIC.endswith((".gif", ".mp4")):
@@ -460,7 +460,7 @@ async def zed_handler(event):
     name_zed = user_zed.first_name
     if query.startswith("اليدوي") and event.query.user_id == zedub.uid:
         zelzal = f"**• عـزيـزي ** [{name_zed}](tg://user?id={user}) \n**• اليـك شـرح اعـادة التشغيـل اليـدوي↓**"
-        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zzzlvv/62")]]
+        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zSERO_0090/62")]]
         result = builder.article(title="zedub",text=zelzal,buttons=buttons,link_preview=False)
         await event.answer([result] if result else None)
 @zedub.zed_cmd(pattern="اليدوي(?: |$)(.*)")
@@ -494,7 +494,7 @@ async def zed_handler(event):
     name_zed = user_zed.first_name
     if query.startswith("الفيزا") and event.query.user_id == zedub.uid:
         zelzal = f"**• عـزيـزي ** [{name_zed}](tg://user?id={user}) \n**• اليـك الفيـزا الخـاصـه بهيـروكـو↓**"
-        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zzzlvv/64")]]
+        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zSERO_0090/64")]]
         result = builder.article(title="zedub",text=zelzal,buttons=buttons,link_preview=False)
         await event.answer([result] if result else None)
 @zedub.zed_cmd(pattern="الفيزا(?: |$)(.*)")
@@ -528,7 +528,7 @@ async def zed_handler(event):
     name_zed = user_zed.first_name
     if query.startswith("الهيروكو") and event.query.user_id == zedub.uid:
         zelzal = f"**• عـزيـزي ** [{name_zed}](tg://user?id={user}) \n**• اليـك شـرح إنشـاء حسـاب هيـروكـو↓**"
-        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zzzlvv/63")]]
+        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zSERO_0090/63")]]
         result = builder.article(title="zedub",text=zelzal,buttons=buttons,link_preview=False)
         await event.answer([result] if result else None)
 @zedub.zed_cmd(pattern="الهيروكو(?: |$)(.*)")
@@ -562,7 +562,7 @@ async def zed_handler(event):
     name_zed = user_zed.first_name
     if query.startswith("التنصيب") and event.query.user_id == zedub.uid:
         zelzal = f"**• عـزيـزي ** [{name_zed}](tg://user?id={user}) \n**• اليـك شـرح تنصيب السـورس ع هيـروكـو↓**"
-        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zzzlvv/65")]]
+        buttons = [[Button.url("اضغــط هنــا", "https://t.me/zSERO_0090/65")]]
         result = builder.article(title="zedub",text=zelzal,buttons=buttons,link_preview=False)
         await event.answer([result] if result else None)
 @zedub.zed_cmd(pattern="التنصيب(?: |$)(.*)")
