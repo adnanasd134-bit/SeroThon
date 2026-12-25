@@ -190,8 +190,8 @@ async def startupmessage():
             Config.ZEDUBLOGO = await zedub.tgbot.send_file(
                 BOTLOG_CHATID,
                 "https://telegra.ph/file/f821d27af168206b472ad.mp4",
-                caption="**•⎆┊تـم بـدء تشغـيل سـورس زدثــون الخاص بك .. بنجاح 🧸♥️**",
-                buttons=[(Button.url("𝙕𝙏𝙝𝙤𝙣𓅛", "https://t.me/SERO"),)],
+                caption="**•⎆┊تـم بـدء تشغـيل سـورس شيرو الخاص بك .. بنجاح 🧸♥️**",
+                buttons=[(Button.url("SERO𓅛", "https://t.me/SERO"),)],
             )
     except Exception as e:
         LOGS.error(e)
