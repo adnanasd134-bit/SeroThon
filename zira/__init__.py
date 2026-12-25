@@ -18,6 +18,9 @@ except Exception:
     raise
 heroku_var = None
 VPS_NOLOAD = False
+import builtins
+builtins.VPS_NOLOAD = []
+builtins.heroku_var = None
 
 __version__ = "3.3.2"
 __license__ = "حقـوق سـورس شيرو"
