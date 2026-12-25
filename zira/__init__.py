@@ -1,20 +1,25 @@
-import signal
-import sys
-import time
+import traceback
+try:
+    import signal
+    import sys
+    import time
 
-import heroku3
+    import heroku3
 
-from .Config import Config
-from .core.logger import logging
-from .core.session import zedub
-from .helpers.functions.converter import Convert
-from .helpers.functions.musictool import *
-from .helpers.utils.utils import runasync
-from .sql_helper.globals import addgvar, delgvar, gvarstatus
+    from .Config import Config
+    from .core.logger import logging
+    from .core.session import zedub
+    from .helpers.functions.converter import Convert
+    from .helpers.functions.musictool import *
+    from .helpers.utils.utils import runasync
+    from .sql_helper.globals import addgvar, delgvar, gvarstatus
+except Exception:
+    traceback.print_exc()
+    raise
 
 __version__ = "3.3.2"
 __license__ = "حقـوق سـورس زدثــون"
-__author__ = "زدثــون <https://T.me/SERO>"
+__author__ = "زدثــون <https://t.me>"
 __copyright__ = "SERO Source (C) 2020 - 2024  " + __author__
 
 zedub.version = __version__
@@ -25,7 +30,7 @@ StartTime = time.time()
 zedversion = "3.3.2"
 
 if Config.UPSTREAM_REPO == "zel":
-    UPSTREAM_REPO_URL = "https://github.com/Zilzalll/SERO"
+    UPSTREAM_REPO_URL = "https://github.com"
 else:
     UPSTREAM_REPO_URL = Config.UPSTREAM_REPO
 
