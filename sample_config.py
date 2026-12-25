@@ -8,6 +8,7 @@ from typing import Set
 from telethon.tl.types import ChatBannedRights
 from validators.url import url
 
+VPS_NOLOAD = []
 
 class Config(object):
     LOGGER = True
@@ -65,6 +66,7 @@ class Config(object):
         or os.environ.get("PM_LOGGR_BOT_API_ID")
         or 0
     )
+    VPS_NOLOAD = []
 
     #فارات زدثــون
     CUSTOM_ALIVE_TEXT = os.environ.get("CUSTOM_ALIVE_TEXT", None)
